@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.ass
+*.srt
+*.lrc
+!examples/*.ass
+!examples/*.srt
+!examples/*.lrc
+.DS_Store
+
