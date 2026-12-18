@@ -1,0 +1,37 @@
+[Script Info]
+Title: upload - LyricAlign 歌词对齐
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Microsoft YaHei,64,&H0000D7FF,&H00FFFFFF,&H99000000,&H66000000,-1,0,0,0,100,100,1,0,1,4,1.5,2,40,40,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.86,0:00:24.35,Lyric,,0,0,0,,{\fad(120,180)}{\kf30}夜{\kf24}班{\kf32}地{\kf24}铁{\kf36}又{\kf26}坐{\kf34}过{\kf28}了{\kf42}一{\kf28}站
+Dialogue: 0,0:00:25.00,0:00:28.69,Lyric,,0,0,0,,{\fad(120,180)}{\kf26}手{\kf30}机{\kf28}屏{\kf36}亮{\kf26}着 {\kf20}\h{\kf8}却{\kf36}没{\kf30}人{\kf28}可{\kf56}谈
+Dialogue: 0,0:00:29.66,0:00:33.65,Lyric,,0,0,0,,{\fad(120,180)}{\kf12}风{\kf26}穿{\kf32}过{\kf36}高{\kf40}楼 {\kf34}\h{\kf6}吹{\kf42}不{\kf46}散{\kf36}的{\kf44}寒
+Dialogue: 0,0:00:34.70,0:00:38.71,Lyric,,0,0,0,,{\fad(120,180)}{\kf18}忽{\kf26}然{\kf28}想{\kf34}起{\kf38}老{\kf28}屋{\kf20}檐{\kf40}下{\kf20}的{\kf34}炊{\kf70}烟
+Dialogue: 0,0:00:39.14,0:00:43.55,Lyric,,0,0,0,,{\fad(120,180)}{\kf22}行{\kf30}李{\kf28}箱{\kf44}里{\kf76}还{\kf36}留{\kf22}着{\kf34}去{\kf19}年{\kf19}的{\kf66}霜
+Dialogue: 0,0:00:44.26,0:00:48.09,Lyric,,0,0,0,,{\fad(120,180)}{\kf22}车{\kf26}票{\kf34}翻{\kf28}来{\kf26}覆{\kf34}去 {\kf18}\h{\kf14}折{\kf28}皱{\kf34}了{\kf30}又{\kf44}展
+Dialogue: 0,0:00:50.91,0:00:55.93,Lyric,,0,0,0,,{\fad(120,180)}{\kf50}风{\kf31}吹{\kf26}过{\kf32}麦{\kf30}田 {\kf20}\h{\kf4}吹{\kf30}过{\kf30}村{\kf40}口{\kf28}那{\kf26}棵{\kf46}老{\kf34}槐{\kf48}树
+Dialogue: 0,0:00:55.98,0:01:00.65,Lyric,,0,0,0,,{\fad(120,180)}{\kf22}妈{\kf32}妈{\kf24}喊{\kf30}吃{\kf26}饭{\kf10}的{\kf28}声{\kf26}音 {\kf6}\h{\kf30}还{\kf24}在{\kf38}记{\kf28}忆{\kf34}里{\kf48}停{\kf38}驻
+Dialogue: 0,0:01:00.70,0:01:05.55,Lyric,,0,0,0,,{\fad(120,180)}{\kf32}走{\kf26}得{\kf32}再{\kf26}远 {\kf18}\h{\kf14}心{\kf19}还{\kf19}是{\kf40}往{\kf40}回{\kf32}走{\kf28}的{\kf40}那{\kf38}条{\kf58}路
+Dialogue: 0,0:01:05.60,0:01:11.87,Lyric,,0,0,0,,{\fad(120,180)}{\kf10}灯{\kf20}火{\kf18}亮{\kf26}起{\kf32}处 {\kf12}\h{\kf16}总{\kf11}有{\kf11}一{\kf42}盏{\kf34}为{\kf28}我{\kf32}留{\kf20}到{\kf44}深{\kf58}夜{\kf64}不{\kf50}熄{\kf54}灭
+Dialogue: 0,0:01:16.00,0:01:19.83,Lyric,,0,0,0,,{\fad(120,180)}{\kf26}巷{\kf30}口{\kf30}小{\kf34}卖{\kf28}部 {\kf42}\h{\kf20}换{\kf26}了{\kf34}几{\kf26}块{\kf32}招{\kf34}牌
+Dialogue: 0,0:01:19.88,0:01:24.21,Lyric,,0,0,0,,{\fad(120,180)}{\kf34}石{\kf26}板{\kf26}路{\kf32}上{\kf30}的{\kf26}雪 {\kf22}\h{\kf18}化{\kf28}了{\kf32}又{\kf24}落{\kf30}下{\kf60}来
+Dialogue: 0,0:01:24.48,0:01:29.37,Lyric,,0,0,0,,{\fad(120,180)}{\kf34}朋{\kf34}友{\kf38}圈{\kf26}里{\kf16}大{\kf16}家{\kf16}都{\kf90}在{\kf48}赶{\kf30}着{\kf36}未{\kf60}来
+Dialogue: 0,0:01:29.48,0:01:34.61,Lyric,,0,0,0,,{\fad(120,180)}{\kf17}只{\kf17}有{\kf30}老{\kf28}家{\kf22}的{\kf24}时{\kf24}间 {\kf34}\h{\kf8}走{\kf14}得{\kf26}慢{\kf28}了{\kf36}半{\kf80}\h{\kf80}拍
+Dialogue: 0,0:01:36.14,0:01:41.51,Lyric,,0,0,0,,{\fad(120,180)}{\kf80}风{\kf32}吹{\kf30}过{\kf30}麦{\kf32}田 {\kf18}\h{\kf4}吹{\kf30}过{\kf28}村{\kf42}口{\kf32}那{\kf26}棵{\kf40}老{\kf38}槐{\kf46}树
+Dialogue: 0,0:01:41.56,0:01:46.26,Lyric,,0,0,0,,{\fad(120,180)}{\kf26}妈{\kf26}妈{\kf26}喊{\kf34}吃{\kf22}饭{\kf12}的{\kf30}声{\kf28}音 {\kf6}\h{\kf26}还{\kf22}在{\kf40}记{\kf28}忆{\kf34}里{\kf48}停{\kf62}驻
+Dialogue: 0,0:01:46.28,0:01:51.15,Lyric,,0,0,0,,{\fad(120,180)}{\kf34}走{\kf26}得{\kf32}再{\kf24}远 {\kf18}\h{\kf14}心{\kf22}还{\kf22}是{\kf34}往{\kf44}回{\kf30}走{\kf28}的{\kf42}那{\kf36}条{\kf56}路
+Dialogue: 0,0:01:51.20,0:01:57.57,Lyric,,0,0,0,,{\fad(120,180)}{\kf10}灯{\kf20}火{\kf16}亮{\kf28}起{\kf38}处 {\kf4}\h{\kf18}总{\kf15}有{\kf15}一{\kf32}盏{\kf36}为{\kf22}我{\kf42}留{\kf18}到{\kf46}深{\kf60}夜{\kf60}不{\kf50}熄{\kf62}灭
+Dialogue: 0,0:01:58.44,0:02:02.92,Lyric,,0,0,0,,{\fad(120,180)}{\kf14}等{\kf36}这{\kf34}一{\kf28}场{\kf60}雪{\kf48}停{\kf38}了 {\kf32}我{\kf22}就{\kf34}买{\kf26}票{\kf32}回{\kf34}家
+Dialogue: 0,0:02:02.97,0:02:08.03,Lyric,,0,0,0,,{\fad(120,180)}{\kf50}不{\kf23}讲{\kf36}这{\kf38}一{\kf16}年{\kf34}多{\kf28}累 {\kf12}\h{\kf18}只{\kf28}想{\kf36}喝{\kf26}碗{\kf48}热{\kf70}汤
+Dialogue: 0,0:02:10.38,0:02:15.49,Lyric,,0,0,0,,{\fad(120,180)}{\kf22}风{\kf22}吹{\kf30}过{\kf34}麦{\kf30}田 {\kf18}\h{\kf10}吹{\kf26}过{\kf34}村{\kf34}口{\kf34}那{\kf22}棵{\kf42}老{\kf36}槐{\kf72}树
+Dialogue: 0,0:02:15.54,0:02:20.25,Lyric,,0,0,0,,{\fad(120,180)}{\kf12}原{\kf30}来{\kf28}最{\kf34}想{\kf32}念{\kf24}的 {\kf20}\h{\kf10}从{\kf38}来{\kf19}不{\kf19}是{\kf52}多{\kf22}大{\kf22}的{\kf35}地{\kf35}方
+Dialogue: 0,0:02:20.30,0:02:24.41,Lyric,,0,0,0,,{\fad(120,180)}{\kf12}只{\kf12}是{\kf42}有{\kf43}人 {\kf73}\h{\kf14}等{\kf54}你{\kf50}回{\kf66}家

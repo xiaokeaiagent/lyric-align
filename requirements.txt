@@ -1,0 +1,8 @@
+# LyricAlign 歌词对齐 依赖
+# 安装：pip install -r requirements.txt
+stable-ts>=2.19
+faster-whisper>=1.0
+demucs>=4.0
+torch>=2.0
+torchaudio>=2.0
+numpy>=1.24
